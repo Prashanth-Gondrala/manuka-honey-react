@@ -1,0 +1,10 @@
+.manuka-container {
+  display: flex;
+  align-items: self-start;
+  padding: 24px;
+  min-height: 100vh;
+  @media screen and (max-width: 767px) {
+    flex-direction: column;
+    align-items: center;
+  }
+}

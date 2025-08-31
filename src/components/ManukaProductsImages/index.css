@@ -1,0 +1,54 @@
+.manuka-products-container {
+  padding: 10px 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: self-start;
+  @media screen and (min-width: 767px) {
+    width: 40%;
+  }
+}
+
+.manuka-product-image {
+  background-image: url("https://res.cloudinary.com/dlrtegnvk/image/upload/v1756615456/24-bg_943a01c3-4b73-4f7c-89f3-1efb3d883c64.webp_i0y2uz.png");
+  background-size: cover;
+}
+
+.manuka-image {
+  height: 250px;
+  @media screen and (min-width: 767px) {
+    height: 300px;
+  }
+  @media screen and (min-width: 992px) {
+    height: 350px;
+  }
+}
+
+.manuka-images {
+  margin: 4px;
+  @media screen and (max-width: 767px) {
+    display: none;
+  }
+  @media screen and (min-width: 767px) {
+    display: block;
+  }
+}
+
+.manuka-product-image-small {
+  width: 50%;
+  @media screen and (min-width: 767px) {
+    height: 120px;
+  }
+  @media screen and (min-width: 992px) {
+    height: 160px;
+  }
+}
+
+.man-image {
+  width: 100%;
+  @media screen and (min-width: 767px) {
+    height: 165px;
+  }
+  @media screen and (min-width: 992px) {
+    height: 220px;
+  }
+}
